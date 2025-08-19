@@ -25,10 +25,10 @@ Sistem chatbot customer support untuk toko online sederhana. Bot menjawab pertan
 
 2. Jalankan Ollama & siapkan model:
    ```bash
-   ollama pull llama3.2:3b
+   ollama pull llama3.2
    ollama serve
    # opsional tes cepat
-   ollama run llama3.2:3b
+   ollama run llama3.2
    ```
    Aplikasi memanggil Ollama pada `http://localhost:11434` (bisa diganti via env `OLLAMA_URL`).
 
